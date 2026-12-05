@@ -116,4 +116,4 @@ These ideas are being considered but not promised:
 
 ## License
 
-[LGPL-3.0-or-later](LICENSE). See also [COPYING.LESSER](COPYING.LESSER).
+[LGPL-3.0-or-later](https://github.com/daniel-osipov/cunning-creepers/blob/main/LICENSE). See also [COPYING.LESSER](https://github.com/daniel-osipov/cunning-creepers/blob/main/COPYING.LESSER).
