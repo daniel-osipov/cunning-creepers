@@ -1,0 +1,47 @@
+{
+  "cunningcreepers.configuration.title": "Cunning Creepers Configuration",
+  "cunningcreepers.configuration.section.cunningcreepers.server.toml": "Server Settings",
+  "cunningcreepers.configuration.section.cunningcreepers.server.toml.title": "Cunning Creepers – Server Settings",
+
+  "cunningcreepers.configuration.running_fuse": "Running Fuse",
+  "cunningcreepers.configuration.running_fuse.button": "Edit",
+  "cunningcreepers.configuration.running_fuse.tooltip": "Ignited creepers keep chasing their target instead of standing still.",
+  "cunningcreepers.configuration.running_fuse.enabled": "Move While Fusing",
+  "cunningcreepers.configuration.running_fuse.enabled.tooltip": "Creepers keep moving toward their target while fusing.\nApplies to creepers that spawn or load after the change.",
+  "cunningcreepers.configuration.running_fuse.speed_multiplier": "Speed Multiplier While Fusing",
+  "cunningcreepers.configuration.running_fuse.speed_multiplier.tooltip": "Movement speed multiplier while fusing (1.0 = normal walking speed).",
+
+  "cunningcreepers.configuration.ignition": "Ignition",
+  "cunningcreepers.configuration.ignition.button": "Edit",
+  "cunningcreepers.configuration.ignition.tooltip": "When the fuse starts and when it is cancelled.",
+  "cunningcreepers.configuration.ignition.ignite_radius": "Ignite Radius",
+  "cunningcreepers.configuration.ignition.ignite_radius.tooltip": "The fuse starts when the target is closer than this (vanilla 3).",
+  "cunningcreepers.configuration.ignition.defuse_radius": "Defuse Radius",
+  "cunningcreepers.configuration.ignition.defuse_radius.tooltip": "The fuse is cancelled when the target is farther away than this (vanilla 7).",
+
+  "cunningcreepers.configuration.contact": "Contact",
+  "cunningcreepers.configuration.contact.button": "Edit",
+  "cunningcreepers.configuration.contact.tooltip": "Creepers explode the moment they touch their target.",
+  "cunningcreepers.configuration.contact.enabled": "Explode on Contact",
+  "cunningcreepers.configuration.contact.enabled.tooltip": "Explode instantly when the hitboxes touch.\nApplies to creepers that spawn or load after the change.",
+  "cunningcreepers.configuration.contact.extra_reach": "Extra Contact Reach",
+  "cunningcreepers.configuration.contact.extra_reach.tooltip": "Extra contact reach in blocks around the creeper's hitbox (0 = hitboxes must touch).",
+
+  "cunningcreepers.configuration.see_through": "See Through",
+  "cunningcreepers.configuration.see_through.button": "Edit",
+  "cunningcreepers.configuration.see_through.tooltip": "Creepers see players through blocks in #cunningcreepers:see_through (glass, leaves, ice, ...).",
+  "cunningcreepers.configuration.see_through.targeting": "Target Through Glass",
+  "cunningcreepers.configuration.see_through.targeting.tooltip": "Target players through see-through blocks.\nApplies to creepers that spawn or load after the change.",
+  "cunningcreepers.configuration.see_through.ignition": "Ignite Through Glass",
+  "cunningcreepers.configuration.see_through.ignition.tooltip": "Ignite and stay ignited through see-through blocks.",
+  "cunningcreepers.configuration.see_through.tinted_glass": "Tinted Glass Is See-Through",
+  "cunningcreepers.configuration.see_through.tinted_glass.tooltip": "Tinted glass counts as see-through. Off excludes it even if it is in the tag.",
+
+  "cunningcreepers.configuration.creeper": "Creeper",
+  "cunningcreepers.configuration.creeper.button": "Edit",
+  "cunningcreepers.configuration.creeper.tooltip": "Fuse time and explosion radius.",
+  "cunningcreepers.configuration.creeper.fuse_ticks": "Fuse Time (Ticks)",
+  "cunningcreepers.configuration.creeper.fuse_ticks.tooltip": "Fuse time in ticks (vanilla 30). Only applied to creepers with vanilla values or values set by this mod.\nApplies to creepers that spawn or load after the change.",
+  "cunningcreepers.configuration.creeper.explosion_radius": "Explosion Radius",
+  "cunningcreepers.configuration.creeper.explosion_radius.tooltip": "Explosion radius (vanilla 3). Same rule as fuse time.\nApplies to creepers that spawn or load after the change."
+}

@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/daniel-osipov/cunning-creepers/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://github.com/daniel-osipov/cunning-creepers"
+logoFile="logo.png"
+logoBlur=false
+authors="${mod_authors}"
+description='''
+Ignited creepers keep chasing you, explode on contact and see (and blast) through glass. Server-side only.
+'''
+# Server-side only: no network payloads or synced registries, so unmodded clients can join.
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

@@ -1,0 +1,12 @@
+{
+  "values": [
+    { "id": "#c:glass_blocks", "required": false },
+    { "id": "#c:glass_panes", "required": false },
+    "minecraft:tinted_glass",
+    "#minecraft:leaves",
+    "minecraft:ice",
+    "minecraft:iron_bars",
+    "minecraft:slime_block",
+    "minecraft:honey_block"
+  ]
+}
